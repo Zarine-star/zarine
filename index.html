@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zarine Zaviera — Personal Profile &amp; Creative Space</title>
+  <meta name="description" content="Website profil modern Zarine Zaviera lengkap dengan animasi interaktif dan aksesoris chibi yang menggemaskan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Ambient & Floating Chibi Decor -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-pattern"></div>
+    <div id="floating-chibi-particles" class="floating-particles"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="brand" aria-label="Zarine Zaviera Home">
+        <span class="brand-chibi-badge" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="32" height="32">
+            <circle cx="20" cy="21" r="14" fill="#ffe4d6"/>
+            <path d="M8 18 C8 8, 32 8, 32 18 C32 14, 27 11, 20 11 C13 11, 8 14, 8 18 Z" fill="#5b3e7a"/>
+            <path d="M10 15 L14 8 L18 13 Z" fill="#ff7eb6"/>
+            <path d="M30 15 L26 8 L22 13 Z" fill="#ff7eb6"/>
+            <circle cx="15" cy="22" r="2.1" fill="#3a274d"/>
+            <circle cx="25" cy="22" r="2.1" fill="#3a274d"/>
+            <circle cx="15.7" cy="21.2" r="0.7" fill="#ffffff"/>
+            <circle cx="25.7" cy="21.2" r="0.7" fill="#ffffff"/>
+            <ellipse cx="12.5" cy="25" rx="2.2" ry="1.2" fill="#ff9ebb" opacity="0.7"/>
+            <ellipse cx="27.5" cy="25" rx="2.2" ry="1.2" fill="#ff9ebb" opacity="0.7"/>
+            <path d="M17.5 26 Q20 28.5 22.5 26" stroke="#c95b7f" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">Zarine<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navigasi utama">
+        <a href="#about">Tentang</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#projects">Portofolio</a>
+        <a href="#chibi-studio">Aksesoris Chibi</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="sparkle-toggle" class="icon-btn" title="Aktifkan/Matikan Efek Sparkle Kursor" aria-pressed="true">
+          <span class="btn-emoji">✨</span>
+        </button>
+        <button id="theme-toggle" class="icon-btn" title="Ganti Tema Terang / Gelap" aria-label="Ganti tema">
+          <span class="theme-icon-light">🌙</span>
+          <span class="theme-icon-dark">☀️</span>
+        </button>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Buka menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Terbuka untuk kolaborasi kreatif</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hai, aku <br />
+            <span class="gradient-text">Zarine Zaviera</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            <span class="mono-prefix">&gt;_</span>
+            <span id="typewriter-role" class="typewriter-text">Creative UI/UX Designer</span>
+            <span class="cursor-blink">|</span>
+          </p>
+
+          <p class="hero-desc">
+            Merangkai pengalaman digital yang modern, ekspresif, dan penuh detail hangat—memadukan desain antarmuka bersih dengan sentuhan ilustrasi serta animasi karakter chibi yang hidup.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Lihat Karya</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#chibi-studio" class="btn btn-secondary">
+              <span>🎀 Mix Aksesoris Chibi</span>
+            </a>
+          </div>
+
+          <div class="hero-quick-tags">
+            <span class="mini-tag">🎨 Visual Design</span>
+            <span class="mini-tag">⚡ Interactive Web</span>
+            <span class="mini-tag">🌸 Chibi Illustration</span>
+          </div>
+        </div>
+
+        <!-- Hero Interactive Chibi Showcase -->
+        <div class="hero-visual reveal">
+          <div class="chibi-stage glass-card">
+            <!-- Speech bubble -->
+            <div class="chibi-bubble" id="hero-chibi-bubble">
+              Klik aku untuk menyapa! ✨
+            </div>
+
+            <!-- Floating Chibi Accessories around avatar -->
+            <div class="orbit-charm charm-1" title="Chibi Star Wand">
+              <svg viewBox="0 0 48 48" width="44" height="44">
+                <line x1="12" y1="38" x2="28" y2="20" stroke="#c084fc" stroke-width="4" stroke-linecap="round"/>
+                <path d="M30 8 L33 15 L41 15.5 L35 20.5 L37 28 L30 23.5 L23 28 L25 20.5 L19 15.5 L27 15 Z" fill="#ffd166" stroke="#f59e0b" stroke-width="1.5" stroke-linejoin="round"/>
+                <circle cx="30" cy="18" r="2.2" fill="#fff"/>
+              </svg>
+            </div>
+            <div class="orbit-charm charm-2" title="Strawberry Boba">
+              <svg viewBox="0 0 48 48" width="44" height="44">
+                <rect x="22" y="4" width="4" height="14" rx="2" fill="#ff7eb6" transform="rotate(10 24 10)"/>
+                <path d="M14 16 L34 16 L31 40 C30.8 41.5 29.5 42.5 28 42.5 L20 42.5 C18.5 42.5 17.2 41.5 17 40 Z" fill="#ffe5f1" stroke="#f472b6" stroke-width="2"/>
+                <path d="M15.2 26 L32.8 26 L31 40 C30.8 41.5 29.5 42.5 28 42.5 L20 42.5 C18.5 42.5 17.2 41.5 17 40 Z" fill="#ffb3d1"/>
+                <rect x="12" y="14" width="24" height="4" rx="2" fill="#c084fc"/>
+                <circle cx="20" cy="36" r="2.3" fill="#4a2c40"/>
+                <circle cx="25" cy="38" r="2.3" fill="#4a2c40"/>
+                <circle cx="28" cy="34" r="2.3" fill="#4a2c40"/>
+              </svg>
+            </div>
+            <div class="orbit-charm charm-3" title="Digital Stylus">
+              <svg viewBox="0 0 48 48" width="42" height="42">
+                <g transform="rotate(-35 24 24)">
+                  <rect x="20" y="8" width="8" height="26" rx="4" fill="#818cf8" stroke="#4f46e5" stroke-width="1.8"/>
+                  <polygon points="20,34 28,34 24,42" fill="#fde68a" stroke="#4f46e5" stroke-width="1.5"/>
+                  <circle cx="24" cy="18" r="2" fill="#fff"/>
+                </g>
+              </svg>
+            </div>
+            <div class="orbit-charm charm-4" title="Sparkle Heart">
+              <svg viewBox="0 0 48 48" width="40" height="40">
+                <path d="M24 40 C24 40 8 29 8 17.5 C8 12.2 12.2 8 17.5 8 C20.8 8 23.6 9.8 24 12.2 C24.4 9.8 27.2 8 30.5 8 C35.8 8 40 12.2 40 17.5 C40 29 24 40 24 40 Z" fill="#ff7eb6" stroke="#ec4899" stroke-width="1.8"/>
+                <circle cx="16" cy="16" r="2.2" fill="#ffffff" opacity="0.8"/>
+              </svg>
+            </div>
+
+            <!-- Main Interactive Photo & Chibi Showcase -->
+            <div class="hero-stage-switcher" role="tablist" aria-label="Pilih tampilan foto atau chibi">
+              <button class="stage-switch-btn active" data-stage-mode="photo" role="tab" aria-selected="true">📸 Foto + Chibi</button>
+              <button class="stage-switch-btn" data-stage-mode="chibi" role="tab" aria-selected="false">🎀 Chibi Mode</button>
+            </div>
+
+            <div id="hero-photo-stage" class="hero-photo-stage" role="button" tabindex="0" aria-label="Foto Zarine Zaviera dengan aksesoris chibi. Klik untuk melihat reaksi lucu.">
+              <div class="hero-photo-clip">
+                <img src="assets/zarine-photo.jpg" alt="Zarine Zaviera" class="hero-photo-img" />
+              </div>
+              <div id="photo-acc-overlay" class="photo-acc-overlay" aria-hidden="true"></div>
+              <div id="photo-mini-chibi" class="photo-mini-chibi" aria-hidden="true"></div>
+            </div>
+
+            <div id="hero-chibi-container" class="chibi-svg-wrap hidden" role="button" tabindex="0" aria-label="Karakter chibi Zarine Zaviera. Klik untuk melihat reaksi lucu."></div>
+
+            <div class="chibi-stage-footer">
+              <span class="stage-label" id="stage-label">Zarine Zaviera • Chibi Overlay</span>
+              <div class="quick-acc-pills" id="hero-acc-pills">
+                <button class="acc-pill active" data-acc="catEars" title="Pasang/Lepas Telinga Kucing">🐱 Cat Ears</button>
+                <button class="acc-pill active" data-acc="starPin" title="Pasang/Lepas Jepit Bintang">⭐ Star Pin</button>
+                <button class="acc-pill" data-acc="glasses" title="Pasang/Lepas Kacamata">👓 Glasses</button>
+                <button class="acc-pill" data-acc="halo" title="Pasang/Lepas Halo">😇 Halo</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Bento Grid Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 / TENTANG SAYA</span>
+          <h2 class="section-title">Mengenal <span class="gradient-text">Zarine Zaviera</span></h2>
+          <p class="section-subtitle">Perpaduan logika desain modern dan imajinasi karakter chibi dalam setiap karya.</p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Main Bio Card -->
+          <article class="bento-card bento-bio glass-card reveal">
+            <div class="bio-header-row">
+              <div class="bio-avatar-wrap">
+                <img src="assets/zarine-photo.jpg" alt="Foto Profil Zarine Zaviera" class="bio-avatar-img" />
+                <span class="bio-avatar-badge" aria-hidden="true">🌸</span>
+              </div>
+              <div>
+                <div class="bento-badge">✨ Cerita Singkat</div>
+                <h3>Desainer &amp; Kreator Digital yang Suka Hal-Hal Menggemaskan</h3>
+              </div>
+            </div>
+            <p>
+              Halo! Aku <strong>Zarine Zaviera</strong>. Aku percaya website dan produk digital tidak harus terasa kaku. Dengan pendekatan desain modern yang rapi serta animasi mikro bertema chibi, setiap interaksi bisa terasa lebih personal, ramah, dan berkesan.
+            </p>
+            <p>
+              Saat tidak sedang merancang antarmuka atau menulis kode CSS animasi, aku biasanya menggambar ilustrasi chibi, meracik palet warna pastel, atau mengeksplorasi tren tipografi terbaru.
+            </p>
+            <div class="bio-highlights">
+              <div class="highlight-item">
+                <span class="highlight-icon">📍</span>
+                <div>
+                  <small>Basis</small>
+                  <strong>Indonesia</strong>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon">🎯</span>
+                <div>
+                  <small>Fokus</small>
+                  <strong>UI/UX &amp; Creative Dev</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Stats Card -->
+          <article class="bento-card bento-stats glass-card reveal">
+            <div class="bento-badge">📊 Ringkasan</div>
+            <div class="stats-list">
+              <div class="stat-box">
+                <span class="stat-num" data-target="28">0</span><span class="stat-plus">+</span>
+                <span class="stat-label">Proyek Kreatif</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num" data-target="45">0</span><span class="stat-plus">+</span>
+                <span class="stat-label">Set Stiker Chibi</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num" data-target="100">0</span><span class="stat-plus">%</span>
+                <span class="stat-label">Dedikasi Detail</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mood / Music Equalizer Card -->
+          <article class="bento-card bento-mood glass-card reveal">
+            <div class="mood-top">
+              <span class="bento-badge">🎧 Vibe Saat Ini</span>
+              <div class="equalizer" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <h4>Lo-Fi Pastel &amp; Matcha Latte</h4>
+            <p class="mood-desc">Mode fokus menyala! Siap mengubah ide sketsa menjadi tampilan web yang halus dan interaktif.</p>
+            <div class="chibi-sticker-inline">
+              <span class="sticker-chip">🧋 Sweet Boba</span>
+              <span class="sticker-chip">🌙 Night Owl</span>
+              <span class="sticker-chip">🎨 Pastel Lover</span>
+            </div>
+          </article>
+
+          <!-- Favorite Chibi Accessories Card -->
+          <article class="bento-card bento-values glass-card reveal">
+            <div class="bento-badge">🎀 Ciri Khas Karya</div>
+            <div class="values-grid">
+              <div class="value-item">
+                <div class="value-icon">✨</div>
+                <h5>Micro-Animations</h5>
+                <p>Transisi lembut yang membuat antarmuka terasa responsif dan hidup.</p>
+              </div>
+              <div class="value-item">
+                <div class="value-icon">🐱</div>
+                <h5>Chibi Personality</h5>
+                <p>Maskot &amp; aksesoris chibi yang memberi kehangatan pada brand.</p>
+              </div>
+              <div class="value-item">
+                <div class="value-icon">📐</div>
+                <h5>Modern Clean Grid</h5>
+                <p>Tipografi jelas, kontras seimbang, dan nyaman di semua ukuran layar.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 / KEAHLIAN</span>
+          <h2 class="section-title">Keahlian &amp; <span class="gradient-text">Tools Favorit</span></h2>
+          <p class="section-subtitle">Kombinasi desain visual, animasi web, dan ilustrasi karakter.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card glass-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-chibi-icon">🎨</span>
+              <h3>UI/UX &amp; Visual Design</h3>
+            </div>
+            <p>Merancang sistem desain modern, wireframe, hingga prototipe interaktif dengan estetika rapi.</p>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="bar-label"><span>Figma &amp; Design System</span><span>94%</span></div>
+                <div class="bar-track"><div class="bar-fill" style="--fill: 94%"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="bar-label"><span>Color &amp; Typography</span><span>90%</span></div>
+                <div class="bar-track"><div class="bar-fill" style="--fill: 90%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-chibi-icon">💻</span>
+              <h3>Frontend &amp; Motion Web</h3>
+            </div>
+            <p>Membangun halaman web responsif dengan animasi CSS/SVG dan interaksi JavaScript yang halus.</p>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="bar-label"><span>HTML5 / Modern CSS</span><span>95%</span></div>
+                <div class="bar-track"><div class="bar-fill" style="--fill: 95%"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="bar-label"><span>Interactive JS &amp; SVG</span><span>88%</span></div>
+                <div class="bar-track"><div class="bar-fill" style="--fill: 88%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-chibi-icon">🌸</span>
+              <h3>Chibi &amp; Character Art</h3>
+            </div>
+            <p>Menciptakan karakter maskot, paket stiker ekspresif, serta aksesoris visual bertema kawaii-modern.</p>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="bar-label"><span>Chibi Character Design</span><span>96%</span></div>
+                <div class="bar-track"><div class="bar-fill" style="--fill: 96%"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="bar-label"><span>Vector &amp; Sticker Pack</span><span>92%</span></div>
+                <div class="bar-track"><div class="bar-fill" style="--fill: 92%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio / Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 / PORTOFOLIO</span>
+          <h2 class="section-title">Karya <span class="gradient-text">Pilihan</span></h2>
+          <p class="section-subtitle">Beberapa eksplorasi desain, web interaktif, dan ilustrasi chibi.</p>
+        </div>
+
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter portofolio">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="web">Web Interaktif</button>
+          <button class="filter-btn" data-filter="uiux">UI/UX</button>
+          <button class="filter-btn" data-filter="chibi">Ilustrasi Chibi</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card glass-card tilt-card reveal" data-category="web" data-project="pastel-os">
+            <div class="project-thumb thumb-pastel">
+              <span class="project-chibi-sticker">🎀</span>
+              <div class="thumb-mockup">
+                <div class="mock-dots"><i></i><i></i><i></i></div>
+                <div class="mock-hero-bar"></div>
+                <div class="mock-cards-row"><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Web Interaktif</span>
+              <h3>Pastel Desk Space</h3>
+              <p>Landing page interaktif bergaya desktop mini dengan widget musik dan animasi maskot chibi.</p>
+              <div class="project-tags">
+                <span>HTML/CSS</span><span>SVG Motion</span><span>Glass UI</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card tilt-card reveal" data-category="chibi" data-project="chibi-pack">
+            <div class="project-thumb thumb-berry">
+              <span class="project-chibi-sticker">🐱</span>
+              <div class="thumb-chibi-preview">
+                <svg viewBox="0 0 100 100" width="90" height="90">
+                  <circle cx="50" cy="52" r="32" fill="#ffe4d6"/>
+                  <path d="M22 44 C22 18, 78 18, 78 44 C70 30, 30 30, 22 44 Z" fill="#6d4aff"/>
+                  <polygon points="24,35 32,14 44,28" fill="#ff7eb6"/>
+                  <polygon points="76,35 68,14 56,28" fill="#ff7eb6"/>
+                  <circle cx="38" cy="54" r="4.5" fill="#2d1e40"/>
+                  <circle cx="62" cy="54" r="4.5" fill="#2d1e40"/>
+                  <circle cx="39.5" cy="52.5" r="1.5" fill="#fff"/>
+                  <circle cx="63.5" cy="52.5" r="1.5" fill="#fff"/>
+                  <path d="M44 63 Q50 69 56 63" stroke="#d9537f" stroke-width="3" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Ilustrasi Chibi</span>
+              <h3>Zaviera Chibi Sticker Set</h3>
+              <p>Koleksi 24 ekspresi stiker chibi bertema keseharian kreator, lengkap dengan aksesoris seasonal.</p>
+              <div class="project-tags">
+                <span>Character Art</span><span>Vector</span><span>Stickers</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card tilt-card reveal" data-category="uiux" data-project="boba-app">
+            <div class="project-thumb thumb-mint">
+              <span class="project-chibi-sticker">🧋</span>
+              <div class="thumb-mobile-mock">
+                <div class="mobile-pill"></div>
+                <div class="mobile-box"></div>
+                <div class="mobile-line"></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">UI/UX</span>
+              <h3>Kawaii Boba Order App</h3>
+              <p>Desain aplikasi pemesanan minuman dengan sistem poin loyalitas berbentuk aksesoris chibi.</p>
+              <div class="project-tags">
+                <span>Figma</span><span>Mobile UI</span><span>Prototype</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Chibi Accessories Studio -->
+    <section id="chibi-studio" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 / INTERAKTIF CHIBI</span>
+          <h2 class="section-title">Studio <span class="gradient-text">Aksesoris Chibi</span></h2>
+          <p class="section-subtitle">Pilih aksesoris &amp; ekspresi untuk mendandani karakter chibi Zarine secara langsung!</p>
+        </div>
+
+        <div class="studio-wrapper glass-card reveal">
+          <div class="studio-preview">
+            <div class="studio-stage">
+              <div id="studio-chibi-container" class="studio-chibi-svg"></div>
+            </div>
+            <div class="studio-mood-row">
+              <button class="mood-btn active" data-mood="happy">😊 Ceria</button>
+              <button class="mood-btn" data-mood="wink">😉 Kedip</button>
+              <button class="mood-btn" data-mood="starry">🤩 Berbinar</button>
+              <button class="mood-btn" data-mood="cozy">😌 Santai</button>
+            </div>
+          </div>
+
+          <div class="studio-controls">
+            <h3>Pilih Aksesoris Chibi</h3>
+            <p class="studio-hint">Perubahan langsung sinkron dengan maskot chibi di halaman ini.</p>
+
+            <div class="accessory-grid" id="studio-acc-grid">
+              <button class="acc-card active" data-acc="catEars">
+                <span class="acc-emoji">🐱</span>
+                <strong>Neko Headband</strong>
+                <small>Telinga kucing pastel</small>
+              </button>
+              <button class="acc-card active" data-acc="starPin">
+                <span class="acc-emoji">⭐</span>
+                <strong>Star Hairpin</strong>
+                <small>Jepit bintang berkilau</small>
+              </button>
+              <button class="acc-card" data-acc="glasses">
+                <span class="acc-emoji">👓</span>
+                <strong>Round Glasses</strong>
+                <small>Kacamata bulat estetik</small>
+              </button>
+              <button class="acc-card" data-acc="ribbon">
+                <span class="acc-emoji">🎀</span>
+                <strong>Sakura Bow</strong>
+                <small>Pita manis di kerah</small>
+              </button>
+              <button class="acc-card" data-acc="headphones">
+                <span class="acc-emoji">🎧</span>
+                <strong>Lo-Fi Headset</strong>
+                <small>Headphone musik neon</small>
+              </button>
+              <button class="acc-card" data-acc="halo">
+                <span class="acc-emoji">😇</span>
+                <strong>Sparkle Halo</strong>
+                <small>Cincin cahaya melayang</small>
+              </button>
+            </div>
+
+            <div class="studio-actions">
+              <button id="randomize-chibi-btn" class="btn btn-primary">🎲 Acak Gaya Chibi</button>
+              <button id="burst-stickers-btn" class="btn btn-secondary">🎉 Hujan Stiker Chibi</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card glass-card reveal">
+          <div class="contact-info">
+            <span class="section-kicker">05 / KONTAK</span>
+            <h2>Mari Berkolaborasi <span class="gradient-text">Bersama!</span></h2>
+            <p>
+              Punya ide proyek web modern, desain antarmuka, atau ingin membuat maskot chibi khusus untuk brand kamu? Kirim pesan saja!
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-item">
+                <span class="c-icon">💌</span>
+                <div>
+                  <small>Email</small>
+                  <div class="email-copy-row">
+                    <strong id="email-text">hello@zarinezaviera.id</strong>
+                    <button id="copy-email-btn" class="copy-btn" type="button">Salin</button>
+                  </div>
+                </div>
+              </div>
+              <div class="social-links">
+                <a href="#contact" class="social-chip" aria-label="Instagram Zarine Zaviera">Instagram</a>
+                <a href="#contact" class="social-chip" aria-label="Dribbble Zarine Zaviera">Dribbble</a>
+                <a href="#contact" class="social-chip" aria-label="GitHub Zarine Zaviera">GitHub</a>
+                <a href="#contact" class="social-chip" aria-label="Behance Zarine Zaviera">Behance</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="sender-name">Nama Kamu</label>
+              <input type="text" id="sender-name" name="name" placeholder="Contoh: Raka Pratama" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Email</label>
+              <input type="email" id="sender-email" name="email" placeholder="nama@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-message">Pesan</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Ceritakan ide atau proyek yang ingin dibuat..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Kirim Pesan ✨</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 <strong>Zarine Zaviera</strong>. Dibuat dengan desain modern &amp; cinta chibi 🌸</p>
+      <a href="#hero" class="back-top">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <!-- Floating Mini Chibi Companion -->
+  <div class="chibi-companion" id="chibi-companion">
+    <div class="companion-bubble" id="companion-bubble">Hai! Scroll yuk~ ✨</div>
+    <button class="companion-btn" id="companion-btn" aria-label="Teman Chibi Mini">
+      <div id="mini-chibi-container"></div>
+    </button>
+  </div>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box glass-card">
+      <button class="modal-close" id="modal-close" aria-label="Tutup detail proyek">✕</button>
+      <span class="modal-cat" id="modal-cat">Kategori</span>
+      <h3 id="modal-title">Judul Proyek</h3>
+      <p id="modal-desc">Deskripsi proyek.</p>
+      <div class="modal-highlights" id="modal-highlights"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="chibi.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
